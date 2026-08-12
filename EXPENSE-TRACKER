@@ -1,0 +1,27 @@
+// Expense Tracker in JavaScript
+
+let expenses = [];
+
+function addExpense(name, amount) {
+    expenses.push({ name, amount });
+    console.log("Expense added successfully!");
+}
+
+function showExpenses() {
+    let total = 0;
+
+    console.log("\nExpenses:");
+
+    expenses.forEach((expense, index) => {
+        console.log(`${index + 1}. ${expense.name} - ₹${expense.amount}`);
+        total += expense.amount;
+    });
+
+    console.log("Total Expense: ₹" + total);
+}
+
+addExpense("Food", 200);
+addExpense("Travel", 150);
+addExpense("Shopping", 500);
+
+showExpenses();
